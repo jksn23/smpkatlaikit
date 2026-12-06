@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="id"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffe7a7">
+<meta name="description" content="SMP Katolik St. Johanis Laikit — sekolah menengah pertama swasta di Desa Laikit, Dimembe, Minahasa Utara. Terakreditasi B. Berakar dalam Iman, Bertumbuh dalam Ilmu, Berbuah dalam Kasih.">
+<title>SMP Katolik St. Johanis Laikit — Beranda</title>
+<style>
+:root{--ink:#262431;--muted:#585663;--paper:#faf9f5;--purple:#7152bc;--line:#dcd9d4;--yellow:#ffe7a7;--green:#d7efe2;--pink:#ffded2;--lav:#e6dcfa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:100%/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:inherit}
+.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+header{background:#fffefa;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:72px}
+.brand{display:flex;gap:12px;align-items:center;text-decoration:none}
+.mark{width:46px;height:46px;flex:none;display:grid;place-items:center;background:#c8b2fd;border:2px solid var(--ink);border-radius:12px;box-shadow:2px 2px var(--ink);font-weight:800;font-size:1.35rem}
+.brand strong{display:block;font-size:1.12rem;line-height:1.15;letter-spacing:-.02em}
+.brand small{display:block;font-size:.75rem;color:var(--muted);margin-top:2px}
+nav a{font-size:.92rem;font-weight:600;text-decoration:none;padding:9px 12px;border-radius:9px}
+nav a:hover{background:#f0eaf9}
+.hero{margin:28px 0 40px;border:2px solid var(--ink);border-radius:22px;box-shadow:4px 5px var(--ink);background:var(--yellow);padding:clamp(26px,4vw,48px)}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--purple)}
+.hero h1{font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.02;letter-spacing:-.03em;margin:12px 0 10px}
+.hero h1 span{color:#6544a4}
+.hero p.lead{max-width:640px;font-size:1.05rem;margin:0}
+.motto{margin-top:18px;font-style:italic;font-weight:600}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.badge{background:#fff;border:1.5px solid var(--ink);border-radius:30px;padding:6px 13px;font-size:.85rem;font-weight:700}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;min-height:44px;padding:10px 18px;border:1.5px solid var(--ink);border-radius:10px;background:#fff;text-decoration:none;font-weight:700;font-size:.93rem}
+.btn.dark{background:var(--ink);color:#fff}
+.btn:hover{transform:translateY(-2px)}
+section{margin:44px 0}
+h2{font-size:clamp(1.6rem,3vw,2.1rem);letter-spacing:-.03em;margin:0 0 6px}
+.kicker{color:var(--purple);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin:0 0 4px}
+.lead{color:var(--muted);margin:0 0 18px;max-width:720px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:#fff;border:1.5px solid var(--ink);border-radius:14px;padding:20px 22px;box-shadow:3px 3px var(--ink)}
+.card h3{margin:0 0 6px;font-size:1.15rem;letter-spacing:-.02em}
+.card p{margin:0;color:#393643;font-size:.93rem}
+.tone-lav{background:var(--lav)}.tone-green{background:var(--green)}.tone-pink{background:var(--pink)}.tone-yellow{background:var(--yellow)}
+table{width:100%;border-collapse:collapse;background:#fff;border:1.5px solid var(--ink);border-radius:14px;overflow:hidden}
+td,th{text-align:left;padding:11px 16px;border-bottom:1px solid var(--line);font-size:.94rem;vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{width:38%;color:var(--muted);font-weight:600}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+.stat{background:#fff;border:1.5px solid var(--ink);border-radius:14px;padding:16px;text-align:center}
+.stat b{display:block;font-size:1.7rem;letter-spacing:-.03em}
+.stat span{font-size:.82rem;color:var(--muted)}
+ul.tight{margin:8px 0 0;padding-left:20px}
+ul.tight li{margin:5px 0;font-size:.94rem}
+.kepsek{display:flex;gap:20px;align-items:flex-start}
+.kepsek .avatar{flex:none;width:74px;height:74px;border-radius:50%;border:2px solid var(--ink);background:var(--lav);display:grid;place-items:center;font-size:1.9rem;font-weight:800;color:#6544a4}
+.kepsek .nama{font-weight:800;font-size:1.15rem}
+.kepsek .jabatan{color:var(--muted);font-size:.88rem}
+.note{background:#f6f8ff;border:1px solid #dbe4ff;border-radius:10px;padding:12px 16px;font-size:.9rem;color:#33314a}
+footer{border-top:1px solid var(--line);margin-top:48px}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px 0;color:var(--muted);font-size:.88rem}
+.foot strong{color:var(--ink)}
+@media(max-width:760px){.grid3,.grid2{grid-template-columns:1fr}.stat-grid{grid-template-columns:repeat(2,1fr)}nav{display:none}.kepsek{flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#beranda"><span class="mark">✝</span><span><strong>SMP Katolik St. Johanis Laikit</strong><small>Desa Laikit · Dimembe · Minahasa Utara</small></span></a>
+<nav><a href="#profil">Profil</a><a href="#data">Data Sekolah</a><a href="#prestasi">Prestasi</a><a href="#ekskul">Ekstrakurikuler</a><a href="#ppdb">PPDB</a><a href="#layanan">Layanan Digital</a><a href="#kontak">Kontak</a></nav>
+</div></header>
+
+<main class="wrap" id="beranda">
+<div class="hero">
+<p class="eyebrow">Sekolah Menengah Pertama · Swasta · Terakreditasi B</p>
+<h1>Berakar dalam Iman,<br>Bertumbuh dalam Ilmu,<br><span>Berbuah dalam Kasih.</span></h1>
+<p class="lead">SMP Katolik St. Johanis Laikit mendidik generasi muda Desa Laikit dan sekitarnya dengan iman yang kuat, ilmu yang tekun, dan kasih yang nyata — di bawah naungan Yayasan Pendidikan Katolik Keuskupan Manado.</p>
+<p class="motto">“Non Scholae, Sed Vitae Discimus” — kita belajar bukan untuk sekolah, melainkan untuk hidup.</p>
+<div class="badges"><span class="badge">NPSN 40102434</span><span class="badge">Akreditasi B (2023)</span><span class="badge">Kurikulum Merdeka</span><span class="badge">5 Hari Sekolah</span></div>
+<div class="actions"><a class="btn dark" href="#ppdb">Pendaftaran Murid Baru</a><a class="btn" href="https://materi.smpkatlaikit.my.id/">Ruang Informatika ↗</a></div>
+</div>
+
+<section id="profil">
+<p class="kicker">Profil Sekolah</p>
+<h2>Tentang Kami</h2>
+<p class="lead">SMP Katolik St. Johanis Laikit adalah sekolah menengah pertama swasta yang berlokasi di Jl. Sukur–Likupang, Desa Laikit, Kecamatan Dimembe, Kabupaten Minahasa Utara, Sulawesi Utara. Sekolah ini melayani peserta didik kelas VII sampai IX dengan suasana belajar yang kekeluargaan: 110 siswa dibimbing 7 guru, sehingga setiap anak dikenal dan diperhatikan.</p>
+<div class="grid3">
+<div class="card tone-lav"><h3>🙏 Iman</h3><p>Pendidikan yang berakar pada iman Katolik: doa, ibadat, dan pembinaan karakter menjadi bagian dari keseharian sekolah.</p></div>
+<div class="card tone-green"><h3>📚 Ilmu</h3><p>Kurikulum Merdeka dengan pembelajaran aktif. Kelas kecil dan guru yang mengenal setiap siswa membuat belajar lebih terarah.</p></div>
+<div class="card tone-pink"><h3>❤ Kasih</h3><p>Lingkungan sekolah yang inklusif dan peduli — diakui lewat Piagam Penghargaan Bupati Minahasa Utara tahun 2025 untuk iklim keamanan, keberagaman, dan inklusivitas.</p></div>
+</div>
+</section>
+
+<section>
+<div class="card">
+<div class="kepsek">
+<span class="avatar">AW</span>
+<div>
+<p class="kicker">Sambutan Kepala Sekolah</p>
+<p style="margin:0 0 10px">Selamat datang di SMP Katolik St. Johanis Laikit. Sekolah kami adalah rumah kedua bagi anak-anak Laikit: tempat mereka belajar dengan gembira, bertumbuh dalam iman dan ilmu, dan berani berkarya untuk sesama. Kami percaya setiap anak membawa talenta yang patut diasah — tugas kami adalah mendampingi mereka menemukannya. Terima kasih atas kepercayaan orang tua dan dukungan seluruh masyarakat. Mari bersama membangun generasi yang berakar, bertumbuh, dan berbuah.</p>
+<p class="nama">Annastas Wantania, S.Pd</p>
+<p class="jabatan">Kepala Sekolah — SMP Katolik St. Johanis Laikit</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="data">
+<p class="kicker">Data Sekolah</p>
+<h2>Data Pokok</h2>
+<p class="lead">Data resmi dari Pusdatin Kemendikdasmen, semester 2026/2027 Gasal.</p>
+<div class="stat-grid">
+<div class="stat"><b>110</b><span>Peserta didik</span></div>
+<div class="stat"><b>7</b><span>Guru</span></div>
+<div class="stat"><b>1 : 15</b><span>Rasio guru–siswa</span></div>
+<div class="stat"><b>B · 86</b><span>Akreditasi (2023)</span></div>
+</div>
+<table style="margin-top:16px">
+<tr><th>Nama Sekolah</th><td>SMP Katolik St. Johanis Laikit</td></tr>
+<tr><th>NPSN</th><td>40102434</td></tr>
+<tr><th>Status / Akreditasi</th><td>Swasta · Terakreditasi B (nilai 86, tahun 2023, BAN-S/M)</td></tr>
+<tr><th>Yayasan</th><td>Yayasan Pendidikan Katolik Keuskupan Manado</td></tr>
+<tr><th>Kurikulum</th><td>Kurikulum Merdeka</td></tr>
+<tr><th>Alamat</th><td>Jl. Sukur–Likupang, Desa Laikit, Kec. Dimembe, Kab. Minahasa Utara, Sulawesi Utara</td></tr>
+<tr><th>Peserta Didik</th><td>110 siswa (68 laki-laki, 42 perempuan) · 3 rombongan belajar</td></tr>
+<tr><th>Guru</th><td>7 guru (2 laki-laki, 5 perempuan)</td></tr>
+<tr><th>Fasilitas</th><td>6 ruang kelas · 2 laboratorium · 1 perpustakaan · Gedung baru dan lapangan basket (diresmikan 25 November 2024)</td></tr>
+<tr><th>Luas Tanah</th><td>2.159 m² · Listrik PLN 1.300 VA · Akses internet dedicated</td></tr>
+<tr><th>Penyelenggaraan</th><td>Sehari penuh / 5 hari sekolah</td></tr>
+</table>
+</section>
+
+<section id="prestasi">
+<p class="kicker">Prestasi</p>
+<h2>Karya dan Penghargaan</h2>
+<div class="grid2">
+<div class="card tone-yellow"><h3>🏆 Satuan Pendidikan SMP Terbaik</h3><p>Piagam Penghargaan dari Pemerintah Kabupaten Minahasa Utara, 4 Mei 2025 — capaian Rapor Pendidikan terbaik pada indikator mutu pembelajaran, iklim keamanan sekolah, iklim keberagaman, dan iklim inklusivitas. Ditandatangani Bupati Dr. Joune J.E. Ganda.</p></div>
+<div class="card tone-green"><h3>🎵 Kolintang di Hadapan Presiden</h3><p>Grup musik kolintang SMP Katolik Laikit tampil pada peresmian Bendungan Kuwil Kawangkoan, 19 Januari 2023, disaksikan langsung Presiden Joko Widodo — musik asli Tanah Minahasa yang dilestarikan lewat ekstrakurikuler sekolah.</p></div>
+<div class="card"><h3>🏫 Gedung Baru &amp; Lapangan Basket</h3><p>Diresmikan 25 November 2024 dan dihadiri Bupati Minahasa Utara — tonggak baru fasilitas belajar dan olahraga bagi siswa Laikit.</p></div>
+<div class="card"><h3>💡 Inovasi Siswa — MIYF 2026</h3><p>Tim Langit MINUT (5 siswa) tampil di Minut Innovation Youth Festival 2026 dengan proyek pemantauan curah hujan untuk koridor Dimembe, Matungkas, dan Airmadidi.</p></div>
+</div>
+<p class="note" style="margin-top:16px">Juga pada 2026: Adelio Manajang mewakili sekolah pada Lomba Tutur Cerita Rakyat Minahasa, 23–24 November 2026.</p>
+</section>
+
+<section id="ekskul">
+<p class="kicker">Ekstrakurikuler</p>
+<h2>Di Luar Kelas</h2>
+<div class="grid3">
+<div class="card"><h3>🏀 Olahraga</h3><p>Bola basket, futsal, renang, bola voli, dan bulu tangkis — termasuk lapangan basket baru sekolah.</p></div>
+<div class="card"><h3>🎵 Seni &amp; Budaya</h3><p>Musik kolintang — warisan budaya Minahasa yang hidup di sekolah, sampai ke panggung nasional.</p></div>
+<div class="card"><h3>💻 Teknologi</h3><p>Informatika dan karya digital siswa — lihat <a href="https://materi.smpkatlaikit.my.id/">Ruang Informatika</a> dan proyek inovasi siswa.</p></div>
+</div>
+</section>
+
+<section id="ppdb">
+<p class="kicker">PPDB / SPMB</p>
+<h2>Penerimaan Murid Baru</h2>
+<p class="lead">Penerimaan murid baru dibuka setiap tahun ajaran baru. Pendaftaran tahun ajaran 2026/2027 lalu berlangsung 4 Mei–1 Juli 2026, dengan daftar ulang 2–10 Juli 2026. Untuk jadwal tahun ajaran berikutnya, hubungi sekolah melalui kontak di bawah.</p>
+<div class="grid2">
+<div class="card"><h3>Syarat Pendaftaran</h3><ul class="tight"><li>Fotokopi akta kelahiran</li><li>Fotokopi kartu keluarga</li><li>Surat keterangan lulus SD</li><li>Rapor</li><li>KIP / PKH / KKS bila ada</li></ul></div>
+<div class="card tone-lav"><h3>Kenapa Memilih Kami</h3><ul class="tight"><li>Terakreditasi B dengan rapor pendidikan terbaik se-Kabupaten Minahasa Utara (2025)</li><li>Kelas kecil — rasio guru–siswa 1 : 15</li><li>Pembinaan iman, ilmu, dan karakter dalam satu lingkungan yang kekeluargaan</li></ul></div>
+</div>
+</section>
+
+<section id="layanan">
+<p class="kicker">Layanan Digital</p>
+<h2>Belajar Daring</h2>
+<div class="grid2">
+<div class="card tone-yellow"><h3>📖 Ruang Informatika</h3><p>Materi Informatika kelas VII, VIII, dan IX — lab interaktif, modul belajar, tugas, dan Buku Siswa. Dibimbing Mner Lino, dibantu asisten kelas Velina di grup WhatsApp.</p><p style="margin-top:10px"><a class="btn" href="https://materi.smpkatlaikit.my.id/">Buka materi.smpkatlaikit.my.id ↗</a></p></div>
+<div class="card"><h3>💬 Asisten Kelas Velina</h3><p>Siswa kelas VII–IX dapat bertanya tentang materi Informatika langsung di grup WhatsApp kelas masing-masing — Velina menjawab dari materi pelajaran.</p></div>
+</div>
+</section>
+
+<section id="kontak">
+<p class="kicker">Kontak</p>
+<h2>Hubungi Kami</h2>
+<table>
+<tr><th>Alamat</th><td>Jl. Sukur–Likupang, Desa Laikit, Kec. Dimembe, Kab. Minahasa Utara, Sulawesi Utara — <a href="https://maps.google.com/?q=1.489186,124.975943">Lihat di Google Maps ↗</a></td></tr>
+<tr><th>Telepon / WhatsApp</th><td><a href="tel:+6282389571271">0823-8957-1271</a></td></tr>
+<tr><th>Email</th><td><a href="mailto:spekat20@gmail.com">spekat20@gmail.com</a></td></tr>
+<tr><th>Instagram</th><td><a href="https://www.instagram.com/smp_st_johanis_laikit_official/">@smp_st_johanis_laikit_official ↗</a></td></tr>
+<tr><th>Facebook</th><td>SMP Katolik St. Johanis Laikit-SJJHS</td></tr>
+</table>
+</section>
+</main>
+
+<footer><div class="wrap foot">
+<span><strong>SMP Katolik St. Johanis Laikit</strong> · NPSN 40102434 · Terakreditasi B</span>
+<span>Berakar dalam Iman, Bertumbuh dalam Ilmu, Berbuah dalam Kasih.</span>
+</div></footer>
+</body></html>
